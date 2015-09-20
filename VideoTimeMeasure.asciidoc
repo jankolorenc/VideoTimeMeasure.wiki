@@ -1,0 +1,9 @@
+This application measures time in video clip. Wide range of formats are supported to measure time directly in camcorder's native video format.
+
+Use video from camcorders or hardware encoders. Software encoders can damage time information in video even running on powerful hardware.
+
+== Basic usage
+ . Open video file by selecting 'Open' item in 'File' menu.
+ . Select desired timestamp cell in table right to the video image.
+ . Navigate to time using arrow buttons below video.
+ . Continue to next timestamp. (Press enter on insert row and use mouse.)
